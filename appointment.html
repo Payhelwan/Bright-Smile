@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request Appointment | Bright Smile Dental Care</title>
+  <meta name="description" content="Request a dental appointment online 24/7 at Bright Smile Dental Care. Fill out our easy form and our team will confirm your visit promptly.">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Favicon (fallback) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦷</text></svg>">
+</head>
+<body>
+
+  <!-- ============================================================
+       SKIP LINK (Accessibility)
+       ============================================================ -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header class="site-header" role="banner">
+    <div class="header-inner container">
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="Bright Smile Dental Care — Home">Bright Smile</a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="emergency.html">Emergency</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#team">Our Team</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <a href="tel:+15550123456" class="header-phone" aria-label="Call us at (555) 012-3456">
+          <span class="material-symbols-outlined">call</span>
+          (555) 012-3456
+        </a>
+        <a href="appointment.html" class="btn btn-primary btn-sm active" aria-label="Book your appointment now">Book Now</a>
+        <button class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation menu">
+    <div class="mobile-menu-panel">
+      <button class="mobile-menu-close" aria-label="Close navigation menu">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+      <nav aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="emergency.html">Emergency</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#team">Our Team</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="appointment.html" class="active">Book Now</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main id="main-content">
+
+    <!-- ========== Page Hero ========== -->
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="text-display" style="color: var(--color-primary);">Request Your Visit</h1>
+        <p>We're looking forward to seeing your smile. Fill out the form below and our team will reach out to finalise your appointment time.</p>
+      </div>
+    </section>
+
+    <!-- ========== Form + Sidebar Grid ========== -->
+    <div class="form-page-grid container">
+
+      <!-- ———— Left Column: Appointment Form ———— -->
+      <div class="form-card">
+        <form id="appointment-form" novalidate>
+
+          <!-- Row: Full Name + Phone Number -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="full-name">Full Name</label>
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                class="form-input"
+                placeholder="e.g. Jane Doe"
+                required
+                autocomplete="name"
+                aria-required="true"
+              >
+            </div>
+            <div class="form-group">
+              <label for="phone-number">Phone Number</label>
+              <input
+                type="tel"
+                id="phone-number"
+                name="phone"
+                class="form-input"
+                placeholder="e.g. (555) 012-3456"
+                required
+                autocomplete="tel"
+                aria-required="true"
+              >
+            </div>
+          </div>
+
+          <!-- Email Address -->
+          <div class="form-group">
+            <label for="email-address">Email Address</label>
+            <input
+              type="email"
+              id="email-address"
+              name="email"
+              class="form-input"
+              placeholder="e.g. jane@example.com"
+              required
+              autocomplete="email"
+              aria-required="true"
+            >
+          </div>
+
+          <!-- Patient Status (Radio Group) -->
+          <div class="form-group">
+            <label id="patient-status-label">Patient Status</label>
+            <div class="radio-group" role="radiogroup" aria-labelledby="patient-status-label">
+              <label class="radio-option">
+                <input type="radio" name="patientStatus" value="new" checked>
+                <span class="radio-label">
+                  <span class="radio-dot"></span>
+                  New Patient
+                </span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="patientStatus" value="existing">
+                <span class="radio-label">
+                  <span class="radio-dot"></span>
+                  Existing Patient
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Reason for Visit -->
+          <div class="form-group">
+            <label for="visit-reason">Reason for Visit</label>
+            <select id="visit-reason" name="visitReason" class="form-select" required aria-required="true">
+              <option value="" disabled selected>Select a reason…</option>
+              <option value="checkup">General Checkup &amp; Cleaning</option>
+              <option value="emergency">Emergency Care / Pain</option>
+              <option value="cosmetic">Cosmetic Consultation</option>
+              <option value="orthodontics">Invisalign / Braces</option>
+              <option value="restorative">Restorative (Crowns/Implants)</option>
+              <option value="pediatric">Pediatric Dentistry</option>
+            </select>
+          </div>
+
+          <!-- Row: Preferred Day + Preferred Time -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="preferred-day">Preferred Day</label>
+              <select id="preferred-day" name="preferredDay" class="form-select">
+                <option value="" disabled selected>Select a day…</option>
+                <option value="monday">Monday</option>
+                <option value="tuesday">Tuesday</option>
+                <option value="wednesday">Wednesday</option>
+                <option value="thursday">Thursday</option>
+                <option value="friday">Friday</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="preferred-time">Preferred Time</label>
+              <select id="preferred-time" name="preferredTime" class="form-select">
+                <option value="" disabled selected>Select a time…</option>
+                <option value="morning">Morning (8 AM – 12 PM)</option>
+                <option value="afternoon">Afternoon (12 PM – 6 PM)</option>
+                <option value="anytime">Anytime</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="submit-appointment">
+            <span class="material-symbols-outlined">calendar_month</span>
+            Request Appointment
+          </button>
+
+          <!-- Form Notice -->
+          <div class="form-notice">
+            <span class="material-symbols-outlined">info</span>
+            <span>We'll confirm your appointment shortly. For immediate help, <a href="tel:+15550123456" style="color: var(--color-primary); font-weight: 600; text-decoration: underline;">call us</a>.</span>
+          </div>
+
+          <!-- Privacy Notice -->
+          <div class="privacy-notice">
+            <span class="material-symbols-outlined" style="font-size: 16px; vertical-align: text-top;">lock</span>
+            Your information is kept private and secure. We only use it to schedule your visit.
+            See our <a href="#">Privacy Policy</a>.
+          </div>
+
+        </form>
+      </div>
+
+      <!-- ———— Right Column: Sidebar ———— -->
+      <aside aria-label="Practice information sidebar">
+
+        <!-- Sidebar Photo -->
+        <div class="sidebar-photo">
+          <img
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4Cs_9_LGCXzLsTLK6D-TWJJJMgKF-68IRHTvGVyCMP88IaMQAB9JvaEfTejwNr-Hu5okyLUM_fqU1Y3Hu3NPUPkva07jhDTMXwsTvAmSHh_TDwAMww_AviExAm66MnUUobMJNNaJna4vYl-K3FRsHLbOZXTmcMR0COoMYggSoxEkaw9mZ9oxjRDXhxWFPjqT92GPloiL2TU5Kz-O6NSwubMY_itVCfiuko5zQqsFL4dnAqe6SdKLQ"
+            alt="Friendly dental team welcoming patients at Bright Smile Dental Care"
+            loading="lazy"
+          >
+          <div class="sidebar-photo-overlay"></div>
+          <span class="sidebar-photo-badge">
+            <span class="material-symbols-outlined" style="font-size: 16px; vertical-align: text-bottom;">verified</span>
+            Accepting New Patients
+          </span>
+        </div>
+
+        <!-- Location Card -->
+        <div class="sidebar-card">
+          <h3>
+            <span class="material-symbols-outlined">location_on</span>
+            Our Location
+          </h3>
+          <p style="color: var(--color-on-surface-variant); margin-bottom: var(--space-sm);">
+            123 Wellness Way, Dental Suite 400<br>
+            Centerville, CA 90210
+          </p>
+          <!-- Map Thumbnail -->
+          <div class="sidebar-map">
+            <img
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuGiuYR4xCEs5Yje6CE2wQk3bcLgXR8ouXTUW_vzweYxm5sDyYUfMakaIh9pQcxO7nqY4P7JX17CRLZuVXvEj91pC516owOrJqYRRq69WGPR3rlC0ZIASE5SAt4Gs6JoPUfd2Al6Kk9AVP_Fu-oXas4qlVu3eKPl5h20EWTh4hP4Fp0c6YEjPOr1BxAtLKjfwkHYS3QfZ1Hx-qK6vTeb9QEE1vuE7POa66IuTj4StSdwubHE4FbZep"
+              alt="Map showing location of Bright Smile Dental Care at 123 Wellness Way, Centerville"
+              loading="lazy"
+            >
+          </div>
+        </div>
+
+        <!-- Practice Hours Card (accent) -->
+        <div class="sidebar-card accent">
+          <h3>
+            <span class="material-symbols-outlined">schedule</span>
+            Practice Hours
+          </h3>
+          <ul class="sidebar-hours" aria-label="Practice hours">
+            <li>
+              <span class="day">Monday – Thursday</span>
+              <span class="time">8:00 AM – 6:00 PM</span>
+            </li>
+            <li>
+              <span class="day">Friday</span>
+              <span class="time">8:00 AM – 4:00 PM</span>
+            </li>
+            <li>
+              <span class="day">Saturday</span>
+              <span class="time">By Appointment</span>
+            </li>
+            <li>
+              <span class="day">Sunday</span>
+              <span class="time">Closed</span>
+            </li>
+          </ul>
+          <p style="font-size: var(--fs-label-sm); color: var(--color-on-surface-variant); margin-top: var(--space-sm);">
+            <span class="material-symbols-outlined" style="font-size: 16px; vertical-align: text-bottom; color: var(--color-primary);">emergency</span>
+            24/7 emergency support available — <a href="tel:+15550123456" style="color: var(--color-primary); text-decoration: underline;">call anytime</a>.
+          </p>
+        </div>
+
+      </aside>
+
+    </div><!-- /.form-page-grid -->
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Bright Smile</a>
+          <p>Gentle, modern dental care for the whole family. Serving Centerville since 2009.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">
+              <span class="material-symbols-outlined">group</span>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <span class="material-symbols-outlined">photo_camera</span>
+            </a>
+            <a href="#" aria-label="Google Reviews">
+              <span class="material-symbols-outlined">star</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#team">Our Team</a></li>
+            <li><a href="fees.html">Fees & Insurance</a></li>
+          </ul>
+        </div>
+
+        <!-- Patient Resources -->
+        <div class="footer-col">
+          <h4>For Patients</h4>
+          <ul>
+            <li><a href="appointment.html">Book Appointment</a></li>
+            <li><a href="emergency.html">Emergency Care</a></li>
+            <li><a href="#">New Patient Info</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Column -->
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul>
+            <li>
+              <a href="tel:+15550123456">
+                <span class="material-symbols-outlined" style="font-size: 16px; vertical-align: text-bottom;">call</span>
+                (555) 012-3456
+              </a>
+            </li>
+            <li>
+              <a href="mailto:hello@brightsmiledentalcare.com">
+                <span class="material-symbols-outlined" style="font-size: 16px; vertical-align: text-bottom;">mail</span>
+                hello@brightsmile…
+              </a>
+            </li>
+            <li>
+              <span class="material-symbols-outlined" style="font-size: 16px; vertical-align: text-bottom;">location_on</span>
+              123 Wellness Way
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Bright Smile Dental Care. All rights reserved. Built with care in Centerville.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FAB — Mobile Booking Button (links to top of form on this page) -->
+  <a href="#appointment-form" class="fab-booking" aria-label="Jump to booking form">
+    <span class="material-symbols-outlined">edit_calendar</span>
+  </a>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

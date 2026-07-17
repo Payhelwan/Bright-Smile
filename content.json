@@ -1,0 +1,244 @@
+{
+  "_instructions": "This file stores all editable content for the Bright Smile Dental Care website. Update any value below and save — the website reads from this file. Keep the JSON structure intact. For images, replace the 'src' URLs with paths to your own photos (e.g., 'images/dr-wilson.jpg').",
+
+  "practice": {
+    "name": "Bright Smile Dental Care",
+    "tagline": "Gentle, modern dental care for the whole family",
+    "phone": "(555) 012-3456",
+    "phoneHref": "tel:+15550123456",
+    "email": "hello@brightsmiledentalcare.com",
+    "address": {
+      "street": "123 Wellness Way, Dental Suite 400",
+      "city": "Centerville",
+      "state": "CA",
+      "zip": "90210",
+      "full": "123 Wellness Way, Dental Suite 400, Centerville, CA 90210"
+    },
+    "established": 2009,
+    "yearsEstablished": "15+",
+    "happySmiles": "5,000+",
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.835434509374!2d-122.4194155!3d37.7749295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064e1f06b5b%3A0x1dbf5c0f3c4f5c0a!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1234567890"
+  },
+
+  "hours": [
+    { "days": "Monday – Thursday", "time": "8:00 AM – 6:00 PM" },
+    { "days": "Friday", "time": "8:00 AM – 4:00 PM" },
+    { "days": "Saturday", "time": "By Appointment" },
+    { "days": "Sunday", "time": "Closed" }
+  ],
+
+  "emergency": {
+    "headline": "In Pain? We're Here to Help",
+    "subtext": "Same-Day Emergency Appointments Available",
+    "ctaText": "Immediate Assistance",
+    "tips": [
+      {
+        "icon": "dentistry",
+        "title": "Severe Toothache",
+        "description": "Rinse with warm salt water and use floss to remove trapped food. Apply a cold compress to the cheek for swelling."
+      },
+      {
+        "icon": "broken_image",
+        "title": "Chipped or Broken Tooth",
+        "description": "Save any pieces if possible. Rinse your mouth and the broken pieces with warm water to clean them before bringing them in."
+      },
+      {
+        "icon": "warning",
+        "title": "Knocked-Out Tooth",
+        "description": "Handle the tooth by the crown, not the root. Keep it moist in a container of milk and get to us within 60 minutes."
+      },
+      {
+        "icon": "healing",
+        "title": "Lost Filling or Crown",
+        "description": "Protect the sensitive area with over-the-counter dental cement or sugar-free gum. Bring the crown with you if it fell off."
+      },
+      {
+        "icon": "medical_information",
+        "title": "Dental Abscess",
+        "description": "Look for pimple-like swelling on the gums. This is a serious infection — call us immediately for antibiotic treatment."
+      }
+    ]
+  },
+
+  "about": {
+    "headline": "A Gentle Approach for Every Generation",
+    "body": "Established in 2009, Bright Smile Dental Care was founded on the belief that a visit to the dentist should be something you look forward to, not fear. We've built our practice around the needs of our local community — from toddlers' first teeth to seniors' restorative care.",
+    "anxietyNote": "Nervous about the dentist? You're in good hands. We specialise in reassuring anxious patients, using gentle techniques and a calming environment to ensure your comfort is always our first priority.",
+    "highlights": [
+      "Compassionate care for dental anxiety",
+      "Advanced, minimally invasive technology",
+      "Family scheduling for your convenience"
+    ]
+  },
+
+  "services": [
+    {
+      "icon": "health_and_safety",
+      "title": "Preventative Checkups",
+      "description": "Thorough cleanings and exams to keep your smile healthy and catch issues before they start.",
+      "color": "teal"
+    },
+    {
+      "icon": "child_care",
+      "title": "Pediatric Dentistry",
+      "description": "Friendly, fun, and educational dental visits designed specifically for our youngest patients.",
+      "color": "gold"
+    },
+    {
+      "icon": "auto_fix_high",
+      "title": "Cosmetic Services",
+      "description": "Professional whitening, veneers, and bonding to help you achieve the confident smile you deserve.",
+      "color": "coral"
+    },
+    {
+      "icon": "build_circle",
+      "title": "Restorative Care",
+      "description": "Implants, crowns, and bridges tailored to restore the function and beauty of your natural smile.",
+      "color": "teal"
+    },
+    {
+      "icon": "dentistry",
+      "title": "Advanced Hygiene",
+      "description": "Deep cleanings and gum health management to prevent periodontal disease.",
+      "color": "teal"
+    },
+    {
+      "icon": "emergency",
+      "title": "Emergency Care",
+      "description": "Same-day appointments for urgent dental issues. We'll get you out of pain quickly and gently.",
+      "color": "coral"
+    }
+  ],
+
+  "technology": {
+    "headline": "Pain-Minimizing Technology",
+    "body": "Dental technology has come a long way. We invest in the latest equipment not just for better results, but for a gentler experience.",
+    "items": [
+      {
+        "icon": "precision_manufacturing",
+        "title": "Digital 3D Scanning",
+        "description": "No more messy, uncomfortable putty impressions. Just quick, painless digital scans."
+      },
+      {
+        "icon": "flare",
+        "title": "Laser Dentistry",
+        "description": "Minimally invasive procedures with less discomfort and faster healing times."
+      },
+      {
+        "icon": "headset",
+        "title": "In-Chair Comforts",
+        "description": "Noise-canceling headphones and warm blankets to help you drift off into relaxation."
+      }
+    ]
+  },
+
+  "team": [
+    {
+      "name": "Dr. James Wilson",
+      "role": "Lead Dentist",
+      "bio": "With 20 years of experience, Dr. James specialises in restorative care and helping patients overcome dental anxiety. When he's not in the clinic, he coaches his son's little-league team.",
+      "imageSrc": "https://lh3.googleusercontent.com/aida-public/AB6AXuAKOignuJClD3BIFyP_TJRceSIHAZABcl-KApQG3nGvAYgl-sOcn4tsQanMhpb38QZaJMuffaqPEzZQgCBmfJNGHA0tPaP-Etz1PfK1PZyp0-zyb0HZWivaqTomLa96V3zdBBt-31m_Ysq7SB3UGRCxcRXu2iGVzkqJckaNHjQP8lp9uvVRLhGHnZPW8Z4aUy5_4-C0ldSU1X23_YYKWFRm2D5RWH57ovS8PU92eT2Hpqn0fZNruGu5",
+      "imageAlt": "Dr. James Wilson, Lead Dentist at Bright Smile Dental Care"
+    },
+    {
+      "name": "Dr. Sarah Chen",
+      "role": "Associate Dentist",
+      "bio": "Dr. Sarah loves working with children and focuses on preventative education for the whole family. She's known for making even the most nervous little ones feel at ease.",
+      "imageSrc": "https://lh3.googleusercontent.com/aida-public/AB6AXuDp6oaXGD3aKTXIuSl9jlS1-PyppXFEHwGSVIcihLmhzz0fAHvmvmDAl_QfbDCCPjps03aJxmDitxcRRwdStt3hqz82fNYSQCX9CLULRynrrjI1HwxfLifBm0demGgGGyGABj2WhR7F-axCg8fbFyu_YTCWEXB8BqG_GEQyRt5mJtvBxDh15c_iBsQ1r5lA1lpEs51yRwmgiEVNRi9ReRKUhPRfuM14ajeyIEbH24lKPukf6v13aYmK",
+      "imageAlt": "Dr. Sarah Chen, Associate Dentist at Bright Smile Dental Care"
+    },
+    {
+      "name": "Dr. Marcus Reed",
+      "role": "Associate Dentist",
+      "bio": "An expert in cosmetic dentistry and dental implants, Dr. Marcus helps patients find their best smiles. His calm, measured approach puts even the most anxious patients at ease.",
+      "imageSrc": "https://lh3.googleusercontent.com/aida-public/AB6AXuCl8XoLXYjDw2z46haK2H1AhCx42-5PI0MZvOwls36op9uwCSCcGHxVGeypjij-BG6IHgJzffSanLYXYuNZTYPi86brJaMpp_t73lgH_Mchz2SdpvvCBHdeGu_FrX0DzuytEpUCcf9MM56Y9ya0WNWIE0-J2ywH17bDtf57KI4QTVWX_775m5ibBX6PZxOVU05B_8sJq8ANUE75LJxfpt1BsV2yFcMvGFi2mdEJdTZry8Wo1pjGfBJm",
+      "imageAlt": "Dr. Marcus Reed, Associate Dentist at Bright Smile Dental Care"
+    },
+    {
+      "name": "Elena Rodriguez",
+      "role": "Lead Hygienist",
+      "bio": "Elena's gentle touch and thorough cleanings ensure every patient leaves feeling fresh and confident. She's passionate about teaching patients easy at-home care routines.",
+      "imageSrc": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5WqqdiTfMlffMFt92db8QBsPKPkqDzkFQiuifZ-Zi45JbTOUwrbX52inn6-UZIlj6cDM5UNxwoOt3cu1cICFnq-rZE02CiltwqIZHvOg85moaXrdaASonWpt4895W4dG2oZKkX6NGMwm0FU6N619K-b-LB_r29nvMwn5ZWaBlEgbvr6YZ8gse8OpeVz9mK1gcnqZpudwzHiDHwgNHpRo2zsCpWwk4f6PgMW4HZQFHNcJGF1ZMl8RJ",
+      "imageAlt": "Elena Rodriguez, Lead Hygienist at Bright Smile Dental Care"
+    }
+  ],
+
+  "testimonials": [
+    {
+      "quote": "I've always been terrified of the dentist, but Dr. James and his team completely changed that. They were so patient and gentle. I actually don't mind going back now!",
+      "name": "Sarah M.",
+      "detail": "Patient since 2021",
+      "imageSrc": "https://lh3.googleusercontent.com/aida-public/AB6AXuDmGvFI1ZaeGYH_6CEvQQQn-tSNd2cv3M-cZxap8DZR1H-i45kTlu-aUPnDrXcLk4PFHQX-okq2GkE9NvEfpCteCo0YptQPJtbnHFITrLhZ5tx20rU-aRynH-LXXyoMV_gmqxTGIXx8Db8Scn1r6JzBBXWMb9a0Fua4THMUI91Lgo4StMGidw_JpY92Rhm0fjgK2nfNBSrAKII_ydgcCEqesyzEZLpNGmPsOPmidvimc6U0d41GHQd6"
+    },
+    {
+      "quote": "Finding a dentist that my kids actually enjoy visiting was a miracle. Elena is amazing with them, and the whole atmosphere is just so positive.",
+      "name": "David L.",
+      "detail": "Family Plan Member",
+      "imageSrc": "https://lh3.googleusercontent.com/aida-public/AB6AXuAj2Hg-cOyqXdB-gllXkB_prkM8Ya6Eb-SMEmyLdqQud__OuxtQhMm8nYLOYM-sjLnoi9JvbBoBUrGJuVs1DjvENMHVXBdpimsihIz71F3ZSC49vEuL3uJnYaVyMEL2o9hV9OFuz3sqE4F4lcchZnqzGBlBcBMVwCfCgqjMD0kfOmkcUmtUaKLOcuFteMBQ6mKFDrM2dzA4LApXKkseUyapiFLMbnnIkTx3OH_Gj6o72nBSfhn28Dp3"
+    },
+    {
+      "quote": "The cosmetic work I had done by Dr. Marcus was life-changing. He was meticulous and kept me informed at every step. I couldn't be happier with my new smile.",
+      "name": "Jessica W.",
+      "detail": "Veneers Patient",
+      "imageSrc": "https://lh3.googleusercontent.com/aida-public/AB6AXuCfLL1YSomejvkEvVRCy0FK21o-WIwcILJDChiHaFWRX2H231E8QsOEmsNupbfukQ53px7v_JZxau6ne4u5MJC-id24355ivc01kn9XuHGa54zJhHJqC4mXI12w5cZtdAMcnBfHDnMyOLRSKV1x45Nfw1X3jPHOs-p5VBtL1Bpx46_VSvc-jwRCtdOabu14au5V5dle5nBadXScQ_1klNyjjBnUVN4V8BVK4wVIqkigOAgMSLzc1btc"
+    }
+  ],
+
+  "fees": {
+    "headline": "Transparent Care, No-Surprise Pricing",
+    "body": "We believe dental health should be accessible and stress-free. From clear upfront costs to flexible payment options, we ensure you always know exactly what to expect.",
+    "entryFees": [
+      {
+        "icon": "medical_services",
+        "title": "New Patient Exam",
+        "price": "$99",
+        "label": "Limited Time",
+        "includes": ["Comprehensive Oral Exam", "Digital X-Rays (Full Set)", "Personalised Treatment Plan"]
+      },
+      {
+        "icon": "clean_hands",
+        "title": "Routine Cleaning",
+        "price": "$145",
+        "label": "Standard Rate",
+        "includes": ["Professional Scaling", "Polishing & Fluoride", "Gum Health Assessment"]
+      },
+      {
+        "icon": "emergency",
+        "title": "Emergency Visit",
+        "price": "$120",
+        "label": "Emergency Fee",
+        "includes": ["Urgent Pain Diagnosis", "Targeted Radiograph", "Immediate Relief Plan"]
+      }
+    ],
+    "insurance": [
+      "Delta Dental", "Aetna PPO", "Cigna", "MetLife",
+      "Guardian", "United Healthcare", "BlueCross BlueShield", "Humana"
+    ],
+    "guarantees": [
+      {
+        "icon": "description",
+        "title": "Written Estimates",
+        "description": "Before any treatment begins, you'll receive a detailed written estimate. We break down the total cost, your estimated insurance contribution, and your final out-of-pocket amount."
+      },
+      {
+        "icon": "payments",
+        "title": "Flexible Payment Options",
+        "description": "We accept all major credit cards, HSA/FSA cards, and offer 0% interest financing through CareCredit for larger procedures."
+      },
+      {
+        "icon": "verified_user",
+        "title": "Benefit Coordination",
+        "description": "Our insurance specialists work directly with your provider to ensure you get every dollar of benefit you're entitled to."
+      }
+    ]
+  },
+
+  "appointmentReasons": [
+    "General Checkup & Cleaning",
+    "Emergency Care / Pain",
+    "Cosmetic Consultation",
+    "Invisalign / Braces",
+    "Restorative (Crowns / Implants)",
+    "Pediatric Dentistry"
+  ]
+}

@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bright Smile Dental Care | Gentle &amp; Modern Family Dentistry</title>
+  <meta name="description" content="Bright Smile Dental Care offers gentle, modern family dentistry in Centerville, CA. From preventative checkups to emergency care, we deliver clinical excellence in a warm, welcoming environment.">
+  <meta name="theme-color" content="#9e4039">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Bright Smile Dental Care | Gentle & Modern Family Dentistry">
+  <meta property="og:description" content="Gentle, modern dental care for the whole family. Same-day emergency appointments available.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.brightsmiledentalcare.com/">
+  <meta property="og:image" content="https://lh3.googleusercontent.com/aida-public/AB6AXuD85U_nU9E25CARUp3_z7O1IsaPh41itMbnNfql9-3BnebrrboA5FEOVRIamivUx_tmDBZhgtEV8GLNTrATFNjxxJA7XtJmu7HSugWcKnfZHPGwf_5sjygbpBmALsp85AdYCGaT3ACu01dsF8GFyejL2KNIeMToy9QHnLKy1Ay988mW_lAffefRQEe6cXn3ksE8SeSH-c8Zifq5jmcJCKqHXxfDiceJV3v0vyn0Ps5XKW4E9Lys870P">
+
+  <!-- Preconnect to Google Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Structured Data: Dentist (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Bright Smile Dental Care",
+    "description": "Gentle, modern dental care for the whole family. Clinical excellence in a warm, welcoming environment.",
+    "url": "https://www.brightsmiledentalcare.com",
+    "telephone": "+15550123456",
+    "email": "hello@brightsmiledentalcare.com",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD85U_nU9E25CARUp3_z7O1IsaPh41itMbnNfql9-3BnebrrboA5FEOVRIamivUx_tmDBZhgtEV8GLNTrATFNjxxJA7XtJmu7HSugWcKnfZHPGwf_5sjygbpBmALsp85AdYCGaT3ACu01dsF8GFyejL2KNIeMToy9QHnLKy1Ay988mW_lAffefRQEe6cXn3ksE8SeSH-c8Zifq5jmcJCKqHXxfDiceJV3v0vyn0Ps5XKW4E9Lys870P",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Wellness Way, Dental Suite 400",
+      "addressLocality": "Centerville",
+      "addressRegion": "CA",
+      "postalCode": "90210",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7749,
+      "longitude": -122.4194
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Friday",
+        "opens": "08:00",
+        "closes": "16:00"
+      }
+    ],
+    "priceRange": "$$",
+    "areaServed": {
+      "@type": "City",
+      "name": "Centerville"
+    },
+    "sameAs": []
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       1. SKIP LINK (Accessibility)
+       ============================================================ -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ============================================================
+       2. HEADER — Fixed, Glassmorphic
+       ============================================================ -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="Bright Smile Dental Care — Home">Bright Smile</a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="emergency.html">Emergency</a>
+        <a href="#services">Services</a>
+        <a href="#team">Our Team</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <!-- Phone -->
+        <a href="tel:+15550123456" class="header-phone" aria-label="Call us at (555) 012-3456">
+          <span class="material-symbols-outlined">call</span>
+          (555) 012-3456
+        </a>
+
+        <!-- Book Now CTA -->
+        <a href="appointment.html" class="btn btn-primary btn-sm" id="header-book-btn">Book Now</a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" id="mobile-menu-toggle">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation menu">
+    <div class="mobile-menu-panel">
+      <button class="mobile-menu-close" aria-label="Close navigation menu">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+      <nav aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="emergency.html">Emergency</a>
+        <a href="#services">Services</a>
+        <a href="#team">Our Team</a>
+        <a href="#contact">Contact</a>
+        <a href="appointment.html">Book Appointment</a>
+        <a href="tel:+15550123456">
+          <span class="material-symbols-outlined" style="font-size:18px;vertical-align:middle;margin-right:4px;">call</span>
+          (555) 012-3456
+        </a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main id="main-content">
+
+    <!-- ============================================================
+         3. HERO SECTION
+         ============================================================ -->
+    <section class="hero" aria-label="Welcome hero">
+      <div class="container">
+        <div class="hero-grid">
+
+          <!-- Hero Content (text side) -->
+          <div class="hero-content">
+            <span class="hero-badge">Family-Centered Dental Care</span>
+            <h1 class="text-display hero-title">Gentle, modern dental care for the whole family</h1>
+            <p class="hero-subtitle">
+              We combine clinical excellence with a warm, welcoming environment — so every visit feels less like an appointment and more like catching up with friends who happen to be great at dentistry.
+            </p>
+            <div class="hero-actions">
+              <a href="appointment.html" class="btn btn-primary btn-lg" id="hero-cta-appointment">
+                <span class="material-symbols-outlined">calendar_month</span>
+                Request Appointment
+              </a>
+              <a href="tel:+15550123456" class="btn btn-outline btn-lg" id="hero-cta-call">
+                <span class="material-symbols-outlined">call</span>
+                Click to Call
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Visual (image side) -->
+          <div class="hero-visual">
+            <div class="hero-image-wrap">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD85U_nU9E25CARUp3_z7O1IsaPh41itMbnNfql9-3BnebrrboA5FEOVRIamivUx_tmDBZhgtEV8GLNTrATFNjxxJA7XtJmu7HSugWcKnfZHPGwf_5sjygbpBmALsp85AdYCGaT3ACu01dsF8GFyejL2KNIeMToy9QHnLKy1Ay988mW_lAffefRQEe6cXn3ksE8SeSH-c8Zifq5jmcJCKqHXxfDiceJV3v0vyn0Ps5XKW4E9Lys870P"
+                   alt="Smiling family at Bright Smile Dental Care, showcasing modern and welcoming dental office"
+                   width="600" height="600" loading="eager">
+            </div>
+
+            <!-- Stat Badge -->
+            <div class="hero-stat">
+              <div class="hero-stat-icon">
+                <span class="material-symbols-outlined filled">verified</span>
+              </div>
+              <div>
+                <div class="hero-stat-label">Trusted for 15+ Years</div>
+                <div class="hero-stat-sub">Over 5,000 happy smiles</div>
+              </div>
+            </div>
+
+            <!-- Decorative Blob -->
+            <div class="hero-blob" aria-hidden="true"></div>
+          </div>
+
+        </div><!-- /.hero-grid -->
+      </div><!-- /.container -->
+    </section>
+
+    <!-- ============================================================
+         4. EMERGENCY BAND
+         ============================================================ -->
+    <section class="emergency-band" aria-label="Emergency dental care">
+      <div class="container">
+        <div class="emergency-band-inner">
+          <div class="emergency-band-left">
+            <div class="emergency-band-icon" aria-hidden="true">
+              <span class="material-symbols-outlined">emergency</span>
+            </div>
+            <div>
+              <h2>In Pain? We're Here to Help</h2>
+              <p>Same-Day Emergency Appointments Available</p>
+            </div>
+          </div>
+          <a href="tel:+15550123456" class="btn btn-white" id="emergency-band-cta">
+            <span class="material-symbols-outlined">call</span>
+            Immediate Assistance
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. ABOUT / WELCOME SECTION
+         ============================================================ -->
+    <section class="section-padding reveal" id="about" aria-label="About our practice">
+      <div class="container">
+        <div class="about-grid">
+
+          <!-- Left Column: Image Grid + Stat Cards -->
+          <div class="about-images">
+            <div class="img-wrap">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnpSrxF0viyOWbH8ROqdZuRysvIZxi46d_l3GZj4oh9lnnYshtbINxU59n9b3FQvARr-KdEG0zcHnlH4XGFxxD6XVoa65nSa_8yyg8shHclx-IRx7CJw4kCThOiDjDU-VZxWwVfi_d47BJjd7tSCyvNYsSwJXEqj2iNBeUkc_p8JFyIdl138-k44AgqU_fJyskgOqa9capJv4MN3LAZhfigP-6XanyCs2lra4KS1XzTfxwlNN4NXU6"
+                   alt="Bright, modern dental treatment room with state-of-the-art equipment"
+                   width="280" height="350" loading="lazy">
+            </div>
+            <div class="img-wrap">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXakCSosRpvlqFdAcj-nqYOnVslVT8roKCyJ3xy2kEP7D9bEv1BHWExWAXDy67mw4LZ2utLwUKX1Y6RyHWyfd7YI78qEIrbOsQCdN_fz9bQz8r85mxrH0kT-6f5xCJkWVSgfP8KuVkDybgV913W6Kyy6rmrDgvm2WNHojRYwYbTFDjR_GAHFh5XGL0b1ONQdlss3gMZ3Bz3jQNrirnagoXd-5hUPLn5enSrnKJa9CiL1L3v5qRLjHB"
+                   alt="Dentist and patient sharing a warm moment during a consultation"
+                   width="280" height="350" loading="lazy">
+            </div>
+            <div class="about-stat-card teal">
+              <span class="material-symbols-outlined">workspace_premium</span>
+              <p class="text-label-md">15+ Years of Trusted Care</p>
+            </div>
+            <div class="about-stat-card gold">
+              <span class="material-symbols-outlined">redeem</span>
+              <p class="text-label-md">New Patient Welcome Gifts</p>
+            </div>
+          </div>
+
+          <!-- Right Column: Copy -->
+          <div class="about-text">
+            <h2 class="text-headline-md">A Gentle Approach for Every Generation</h2>
+            <p>
+              Established in 2009, Bright Smile Dental Care was founded on the belief that a visit to the dentist should be something you look forward to, not fear. We've built our practice around the needs of our local community — from toddlers' first teeth to seniors' restorative care.
+            </p>
+            <p>
+              <strong>Nervous about the dentist?</strong> You're in good hands. We specialise in reassuring anxious patients, using gentle techniques and a calming environment to ensure your comfort is always our first priority.
+            </p>
+            <ul class="check-list">
+              <li>
+                <span class="material-symbols-outlined filled">check_circle</span>
+                Compassionate care for dental anxiety
+              </li>
+              <li>
+                <span class="material-symbols-outlined filled">check_circle</span>
+                Advanced, minimally invasive technology
+              </li>
+              <li>
+                <span class="material-symbols-outlined filled">check_circle</span>
+                Family scheduling for your convenience
+              </li>
+            </ul>
+            <a href="appointment.html" class="text-link" id="about-learn-more">
+              Schedule Your First Visit
+              <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
+
+        </div><!-- /.about-grid -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. SERVICES SECTION
+         ============================================================ -->
+    <section id="services" class="services-bg section-padding" aria-label="Our dental services">
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header">
+          <h2 class="text-headline-md">Comprehensive Care for Every Smile</h2>
+          <p class="text-body-lg">From routine cleanings to advanced restorative treatments, our full-service practice has you covered.</p>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="services-grid reveal">
+
+          <!-- Card 1: Preventative Checkups -->
+          <div class="card" id="service-preventative">
+            <div class="card-icon teal">
+              <span class="material-symbols-outlined">health_and_safety</span>
+            </div>
+            <h3 class="card-title">Preventative Checkups</h3>
+            <p class="card-body">Thorough cleanings and exams to keep your smile healthy and catch issues before they start.</p>
+            <a href="appointment.html" class="card-link">
+              Book a Checkup <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Card 2: Pediatric Dentistry -->
+          <div class="card" id="service-pediatric">
+            <div class="card-icon gold">
+              <span class="material-symbols-outlined">child_care</span>
+            </div>
+            <h3 class="card-title">Pediatric Dentistry</h3>
+            <p class="card-body">Friendly, fun, and educational dental visits designed specifically for our youngest patients.</p>
+            <a href="appointment.html" class="card-link">
+              Learn More <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Card 3: Cosmetic Services -->
+          <div class="card" id="service-cosmetic">
+            <div class="card-icon coral">
+              <span class="material-symbols-outlined">auto_fix_high</span>
+            </div>
+            <h3 class="card-title">Cosmetic Services</h3>
+            <p class="card-body">Professional whitening, veneers, and bonding to help you achieve the confident smile you deserve.</p>
+            <a href="appointment.html" class="card-link">
+              Explore Options <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Card 4: Restorative Care (Wide card with image) -->
+          <div class="card service-card-wide" id="service-restorative">
+            <div class="service-card-wide-inner">
+              <div>
+                <div class="card-icon teal">
+                  <span class="material-symbols-outlined">build_circle</span>
+                </div>
+                <h3 class="card-title">Restorative Care</h3>
+                <p class="card-body">Implants, crowns, and bridges tailored to restore the function and beauty of your natural smile.</p>
+                <a href="appointment.html" class="card-link">
+                  Discover Solutions <span class="material-symbols-outlined">arrow_forward</span>
+                </a>
+              </div>
+              <div class="service-card-wide-img">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-b6vXwT6tYaMvFF-yNplIcndUKIhCfgdHk6l0BJMS5N_FOc0RXdDDdDPsKp4pCc6nONOTKdKk3aiAXApngycolMJSbwZgbcsrPs-eKY7SjlN0AcKHgyDMM8Kqb6P7qli79tSDuUrIdbBdoEq7WWwsIBQZAmZaU4mSftWJ2zyjF047ZhHR2l8mwY4mE_88dzWRymt1KQtRNipnuOutCkd_SpX6WnWr6yz84A-GesxEs1zD-3At11Hm"
+                     alt="Close-up of a dental implant restoration procedure"
+                     width="400" height="300" loading="lazy">
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5: Advanced Hygiene -->
+          <div class="card" id="service-hygiene">
+            <div class="card-icon teal">
+              <span class="material-symbols-outlined">dentistry</span>
+            </div>
+            <h3 class="card-title">Advanced Hygiene</h3>
+            <p class="card-body">Deep cleanings and gum health management to prevent periodontal disease.</p>
+            <a href="appointment.html" class="card-link">
+              Learn More <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- Card 6: Emergency Care -->
+          <div class="card" id="service-emergency">
+            <div class="card-icon coral">
+              <span class="material-symbols-outlined">emergency</span>
+            </div>
+            <h3 class="card-title">Emergency Care</h3>
+            <p class="card-body">Same-day appointments for urgent dental issues. We'll get you out of pain quickly and gently.</p>
+            <a href="emergency.html" class="card-link">
+              Get Help Now <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+          </div>
+
+        </div><!-- /.services-grid -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. TECHNOLOGY SECTION
+         ============================================================ -->
+    <section class="section-padding reveal" aria-label="Our technology">
+      <div class="container">
+        <div class="tech-wrap">
+
+          <!-- Tech Content -->
+          <div class="tech-content">
+            <h2 class="text-headline-md">Pain-Minimizing Technology</h2>
+            <p>Dental technology has come a long way. We invest in the latest equipment not just for better results, but for a gentler experience.</p>
+
+            <!-- Tech Item 1 -->
+            <div class="tech-item">
+              <span class="material-symbols-outlined">precision_manufacturing</span>
+              <div>
+                <h4>Digital 3D Scanning</h4>
+                <p>No more messy, uncomfortable putty impressions. Just quick, painless digital scans.</p>
+              </div>
+            </div>
+
+            <!-- Tech Item 2 -->
+            <div class="tech-item">
+              <span class="material-symbols-outlined">flare</span>
+              <div>
+                <h4>Laser Dentistry</h4>
+                <p>Minimally invasive procedures with less discomfort and faster healing times.</p>
+              </div>
+            </div>
+
+            <!-- Tech Item 3 -->
+            <div class="tech-item">
+              <span class="material-symbols-outlined">headset</span>
+              <div>
+                <h4>In-Chair Comforts</h4>
+                <p>Noise-canceling headphones and warm blankets to help you drift off into relaxation.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tech Image -->
+          <div class="tech-image">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB940oYoKCbSn_bbIu3iAmJHoEbgckC-xzk1qxUmc7JYvXVZmmv_EtsUtTV4Bib7eRse2m880DiHCOYliDwDyfr1riDyD3evtuMWBHgrY_SHb2mwoTpZjRMiJW_3qoA1lstkr5wOYGrL82Zf9UmWQksaaZHWuBHwaGvXO1dyfLRDUbfAkBWhEuYxbuhvny2JVES0lPVEz248jpJKW_NCjb_aqyTrlC3R4ACVFfD3kt9xcJAA8kds3Cv"
+                 alt="Advanced dental technology equipment including digital 3D scanner"
+                 width="600" height="500" loading="lazy">
+          </div>
+
+        </div><!-- /.tech-wrap -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. TEAM SECTION
+         ============================================================ -->
+    <section id="team" class="section-padding reveal" aria-label="Our dental team">
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header">
+          <h2 class="text-headline-md">Meet Your Care Team</h2>
+          <p class="text-body-lg">Experienced, compassionate professionals dedicated to your comfort and your smile.</p>
+        </div>
+
+        <!-- Team Grid -->
+        <div class="team-grid">
+
+          <!-- Dr. James Wilson -->
+          <article class="team-card" id="team-james">
+            <div class="team-photo-wrap">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKOignuJClD3BIFyP_TJRceSIHAZABcl-KApQG3nGvAYgl-sOcn4tsQanMhpb38QZaJMuffaqPEzZQgCBmfJNGHA0tPaP-Etz1PfK1PZyp0-zyb0HZWivaqTomLa96V3zdBBt-31m_Ysq7SB3UGRCxcRXu2iGVzkqJckaNHjQP8lp9uvVRLhGHnZPW8Z4aUy5_4-C0ldSU1X23_YYKWFRm2D5RWH57ovS8PU92eT2Hpqn0fZNruGu5"
+                   alt="Dr. James Wilson, Lead Dentist at Bright Smile Dental Care"
+                   width="300" height="400" loading="lazy">
+              <div class="team-overlay">
+                <span class="role">Lead Dentist</span>
+                <span class="name">Dr. James Wilson</span>
+              </div>
+            </div>
+            <p class="team-bio">With 20 years of experience, Dr. James specialises in restorative care and helping patients overcome dental anxiety. When he's not in the clinic, he coaches his son's little-league team.</p>
+          </article>
+
+          <!-- Dr. Sarah Chen -->
+          <article class="team-card" id="team-sarah">
+            <div class="team-photo-wrap">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp6oaXGD3aKTXIuSl9jlS1-PyppXFEHwGSVIcihLmhzz0fAHvmvmDAl_QfbDCCPjps03aJxmDitxcRRwdStt3hqz82fNYSQCX9CLULRynrrjI1HwxfLifBm0demGgGGyGABj2WhR7F-axCg8fbFyu_YTCWEXB8BqG_GEQyRt5mJtvBxDh15c_iBsQ1r5lA1lpEs51yRwmgiEVNRi9ReRKUhPRfuM14ajeyIEbH24lKPukf6v13aYmK"
+                   alt="Dr. Sarah Chen, Associate Dentist at Bright Smile Dental Care"
+                   width="300" height="400" loading="lazy">
+              <div class="team-overlay">
+                <span class="role">Associate Dentist</span>
+                <span class="name">Dr. Sarah Chen</span>
+              </div>
+            </div>
+            <p class="team-bio">Dr. Sarah loves working with children and focuses on preventative education for the whole family. She's known for making even the most nervous little ones feel at ease.</p>
+          </article>
+
+          <!-- Dr. Marcus Reed -->
+          <article class="team-card" id="team-marcus">
+            <div class="team-photo-wrap">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl8XoLXYjDw2z46haK2H1AhCx42-5PI0MZvOwls36op9uwCSCcGHxVGeypjij-BG6IHgJzffSanLYXYuNZTYPi86brJaMpp_t73lgH_Mchz2SdpvvCBHdeGu_FrX0DzuytEpUCcf9MM56Y9ya0WNWIE0-J2ywH17bDtf57KI4QTVWX_775m5ibBX6PZxOVU05B_8sJq8ANUE75LJxfpt1BsV2yFcMvGFi2mdEJdTZry8Wo1pjGfBJm"
+                   alt="Dr. Marcus Reed, Associate Dentist at Bright Smile Dental Care"
+                   width="300" height="400" loading="lazy">
+              <div class="team-overlay">
+                <span class="role">Associate Dentist</span>
+                <span class="name">Dr. Marcus Reed</span>
+              </div>
+            </div>
+            <p class="team-bio">An expert in cosmetic dentistry and dental implants, Dr. Marcus helps patients find their best smiles. His calm, measured approach puts even the most anxious patients at ease.</p>
+          </article>
+
+          <!-- Elena Rodriguez -->
+          <article class="team-card" id="team-elena">
+            <div class="team-photo-wrap">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5WqqdiTfMlffMFt92db8QBsPKPkqDzkFQiuifZ-Zi45JbTOUwrbX52inn6-UZIlj6cDM5UNxwoOt3cu1cICFnq-rZE02CiltwqIZHvOg85moaXrdaASonWpt4895W4dG2oZKkX6NGMwm0FU6N619K-b-LB_r29nvMwn5ZWaBlEgbvr6YZ8gse8OpeVz9mK1gcnqZpudwzHiDHwgNHpRo2zsCpWwk4f6PgMW4HZQFHNcJGF1ZMl8RJ"
+                   alt="Elena Rodriguez, Lead Hygienist at Bright Smile Dental Care"
+                   width="300" height="400" loading="lazy">
+              <div class="team-overlay">
+                <span class="role">Lead Hygienist</span>
+                <span class="name">Elena Rodriguez</span>
+              </div>
+            </div>
+            <p class="team-bio">Elena's gentle touch and thorough cleanings ensure every patient leaves feeling fresh and confident. She's passionate about teaching patients easy at-home care routines.</p>
+          </article>
+
+        </div><!-- /.team-grid -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9. TESTIMONIALS SECTION
+         ============================================================ -->
+    <section class="testimonials-bg section-padding reveal" aria-label="Patient testimonials">
+      <div class="container">
+
+        <!-- Section Header with Stars -->
+        <div class="section-header">
+          <div class="stars" aria-label="5 out of 5 stars">
+            <span class="material-symbols-outlined filled">star</span>
+            <span class="material-symbols-outlined filled">star</span>
+            <span class="material-symbols-outlined filled">star</span>
+            <span class="material-symbols-outlined filled">star</span>
+            <span class="material-symbols-outlined filled">star</span>
+          </div>
+          <h2 class="text-headline-md">What Our Patients Say</h2>
+          <p class="text-body-lg">Hundreds of families trust us with their smiles. Here's why.</p>
+        </div>
+
+        <!-- Testimonials Grid -->
+        <div class="testimonials-grid">
+
+          <!-- Testimonial 1: Sarah M. -->
+          <div class="testimonial-card" id="testimonial-sarah">
+            <p class="testimonial-quote">
+              "I've always been terrified of the dentist, but Dr. James and his team completely changed that. They were so patient and gentle. I actually don't mind going back now!"
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmGvFI1ZaeGYH_6CEvQQQn-tSNd2cv3M-cZxap8DZR1H-i45kTlu-aUPnDrXcLk4PFHQX-okq2GkE9NvEfpCteCo0YptQPJtbnHFITrLhZ5tx20rU-aRynH-LXXyoMV_gmqxTGIXx8Db8Scn1r6JzBBXWMb9a0Fua4THMUI91Lgo4StMGidw_JpY92Rhm0fjgK2nfNBSrAKII_ydgcCEqesyzEZLpNGmPsOPmidvimc6U0d41GHQd6"
+                     alt="Sarah M., patient testimonial" width="48" height="48" loading="lazy">
+              </div>
+              <div>
+                <div class="testimonial-name">Sarah M.</div>
+                <div class="testimonial-detail">Patient since 2021</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2: David L. -->
+          <div class="testimonial-card" id="testimonial-david">
+            <p class="testimonial-quote">
+              "Finding a dentist that my kids actually enjoy visiting was a miracle. Elena is amazing with them, and the whole atmosphere is just so positive."
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj2Hg-cOyqXdB-gllXkB_prkM8Ya6Eb-SMEmyLdqQud__OuxtQhMm8nYLOYM-sjLnoi9JvbBoBUrGJuVs1DjvENMHVXBdpimsihIz71F3ZSC49vEuL3uJnYaVyMEL2o9hV9OFuz3sqE4F4lcchZnqzGBlBcBMVwCfCgqjMD0kfOmkcUmtUaKLOcuFteMBQ6mKFDrM2dzA4LApXKkseUyapiFLMbnnIkTx3OH_Gj6o72nBSfhn28Dp3"
+                     alt="David L., patient testimonial" width="48" height="48" loading="lazy">
+              </div>
+              <div>
+                <div class="testimonial-name">David L.</div>
+                <div class="testimonial-detail">Family Plan Member</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3: Jessica W. -->
+          <div class="testimonial-card" id="testimonial-jessica">
+            <p class="testimonial-quote">
+              "The cosmetic work I had done by Dr. Marcus was life-changing. He was meticulous and kept me informed at every step. I couldn't be happier with my new smile."
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfLL1YSomejvkEvVRCy0FK21o-WIwcILJDChiHaFWRX2H231E8QsOEmsNupbfukQ53px7v_JZxau6ne4u5MJC-id24355ivc01kn9XuHGa54zJhHJqC4mXI12w5cZtdAMcnBfHDnMyOLRSKV1x45Nfw1X3jPHOs-p5VBtL1Bpx46_VSvc-jwRCtdOabu14au5V5dle5nBadXScQ_1klNyjjBnUVN4V8BVK4wVIqkigOAgMSLzc1btc"
+                     alt="Jessica W., patient testimonial" width="48" height="48" loading="lazy">
+              </div>
+              <div>
+                <div class="testimonial-name">Jessica W.</div>
+                <div class="testimonial-detail">Veneers Patient</div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /.testimonials-grid -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         10. CONTACT / LOCATION SECTION
+         ============================================================ -->
+    <section id="contact" class="section-padding reveal" aria-label="Contact and location">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Left Column: Contact Info -->
+          <div>
+            <h2 class="text-headline-md" style="margin-bottom:var(--space-md);">Visit Our Practice</h2>
+
+            <!-- Address -->
+            <div class="contact-info-item">
+              <span class="material-symbols-outlined">location_on</span>
+              <div>
+                <h4>Our Location</h4>
+                <p>123 Wellness Way, Dental Suite 400<br>Centerville, CA 90210</p>
+              </div>
+            </div>
+
+            <!-- Hours -->
+            <div class="contact-info-item">
+              <span class="material-symbols-outlined">schedule</span>
+              <div>
+                <h4>Office Hours</h4>
+                <div class="hours-grid">
+                  <span>Monday – Thursday</span><span>8:00 AM – 6:00 PM</span>
+                  <span>Friday</span><span>8:00 AM – 4:00 PM</span>
+                  <span>Saturday</span><span>By Appointment</span>
+                  <span>Sunday</span><span>Closed</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-info-item">
+              <span class="material-symbols-outlined">call</span>
+              <div>
+                <h4>Phone</h4>
+                <p><a href="tel:+15550123456">(555) 012-3456</a></p>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="contact-info-item">
+              <span class="material-symbols-outlined">mail</span>
+              <div>
+                <h4>Email</h4>
+                <p><a href="mailto:hello@brightsmiledentalcare.com">hello@brightsmiledentalcare.com</a></p>
+              </div>
+            </div>
+
+            <!-- CTA Box -->
+            <div class="contact-cta-box">
+              <h4>Ready to Get Started?</h4>
+              <p>New patients are always welcome. Book your first visit online in under 60 seconds.</p>
+              <a href="appointment.html" class="btn btn-primary btn-lg btn-block" id="contact-book-btn">
+                <span class="material-symbols-outlined">calendar_month</span>
+                Book Online Now
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Map -->
+          <div class="map-container">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAk0osbfjuCG0_yu8VjiGpbm9CsuUVRGFynCM0PCZWYmm37eRoZu9ZWc9L7IInr32-sBRl50S43mKLtMKycxAssyBjyTQg4fUY4o798qKTySUrwxrS0g_p4Gct3WAx30pqOrpE2kKh6_OvqTDIC5xSqfiUrr1cZxGFF0Lbt_nIz71TIOw06408a7XEYFfCBMl2_L59eykNgV2ADZDlZLA0TPy5XGPRe-yFLxAfV8VG2HN78ygX-lL5v"
+                 alt="Map showing the location of Bright Smile Dental Care at 123 Wellness Way, Centerville CA"
+                 width="600" height="400" loading="lazy">
+            <!-- Map Pin Overlay -->
+            <div class="map-pin" aria-hidden="true">
+              <div class="map-pin-icon">
+                <span class="material-symbols-outlined">dentistry</span>
+              </div>
+              <div class="map-pin-label">Bright Smile Dental</div>
+            </div>
+          </div>
+
+        </div><!-- /.contact-grid -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       11. FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Bright Smile</a>
+          <p>Gentle, modern dental care for the whole family. Serving the Centerville community since 2009.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">
+              <span class="material-symbols-outlined">group</span>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <span class="material-symbols-outlined">photo_camera</span>
+            </a>
+            <a href="#" aria-label="Google Reviews">
+              <span class="material-symbols-outlined">reviews</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="emergency.html">Emergency</a></li>
+            <li><a href="appointment.html">Book Now</a></li>
+            <li><a href="fees.html">Fees &amp; Insurance</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Links -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Preventative Checkups</a></li>
+            <li><a href="#services">Pediatric Dentistry</a></li>
+            <li><a href="#services">Cosmetic Services</a></li>
+            <li><a href="#services">Restorative Care</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal Links -->
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Accessibility</a></li>
+          </ul>
+        </div>
+
+      </div><!-- /.footer-grid -->
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2024 Bright Smile Dental Care. All rights reserved. <a href="appointment.html">Book Now</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       12. FAB — Mobile Booking Button
+       ============================================================ -->
+  <a href="appointment.html" class="fab-booking" aria-label="Book an appointment" id="fab-book">
+    <span class="material-symbols-outlined">edit_calendar</span>
+  </a>
+
+  <!-- ============================================================
+       Scripts
+       ============================================================ -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
